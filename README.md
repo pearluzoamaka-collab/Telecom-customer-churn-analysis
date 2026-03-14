@@ -1,5 +1,3 @@
-# Telecom-customer-churn-analysis
-Power BI capstone project
 # Telecom Customer Churn Analysis (Power BI)
 
 ## Project Overview
